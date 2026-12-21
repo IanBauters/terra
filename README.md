@@ -17,7 +17,7 @@ The website has these sections:
 2. Three pillars: democratise, decommodify and decolonise.
 3. Public transport: NMBS and De Lijn.
 4. Work and everyday life: flexi-jobs, the right to repair and company cars.
-5. Care: nursing homes, the GP co-payment and expensive medicines.
+5. Care: nursing homes, the GP co-payment, chronic care, care after pregnancy, medicine prices, fee supplements and nurses.
 6. Nature, which includes dark skies and light pollution.
 7. The budget: a calculator for the yearly revenue.
 8. The steps, the political path and the answers to critics.
