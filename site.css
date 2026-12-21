@@ -233,3 +233,24 @@ nav .wrap{max-width:none}
 .pt .facts{display:contents}
 .pt .op{margin:0}
 }
+/* hero without illustration: full-width title bars in the collage colours */
+.hero .wrap{grid-template-columns:1fr}
+.hero h1{align-items:stretch;font-size:clamp(40px,7vw,96px)}
+.hero h1 span{display:block;padding:4px 22px 10px}
+.hero h1 span:nth-child(1){background:#1d4596;color:#fff}
+.hero h1 span:nth-child(2){background:#2db04a;color:#17181a}
+.hero h1 span:nth-child(3){background:#c9a3e0;color:#17181a}
+.hero p{max-width:60ch}
+/* steps: block 7 fills the rest of the last row */
+.steps{grid-template-columns:1fr}
+@media(min-width:600px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1600px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}.steps li.wide{grid-column:span 2}}
+/* checkbox breathing room */
+.chk{gap:16px}.chk input{margin-top:4px}
+/* long texts use the full width */
+.st p,.fair,.pc p{max-width:none}
+/* "Fair to say" sits at the bottom of equal-height cards */
+.fx{display:flex;flex-direction:column}
+.fx .fair{margin-top:auto;padding-top:22px}
+.ctl .chk{display:flex;gap:16px;align-items:flex-start}
