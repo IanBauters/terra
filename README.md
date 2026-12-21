@@ -16,11 +16,11 @@ The website has these sections:
 1. Belgium now: the current political and budget situation.
 2. Three pillars: democratise, decommodify and decolonise.
 3. Public transport: NMBS, De Lijn and the Luxembourg route to free public transport.
-4. Work and everyday life: flexi-jobs, the right to repair, company cars and jobs in schools.
+4. Work and everyday life: flexi-jobs, the right to repair, company cars, jobs in schools and workers on company boards.
 5. Care: nursing homes, the GP co-payment, chronic care, care after pregnancy, medicine prices, a fixed co-payment per medicine, fee supplements, nurses, healthy food, a smoke-free generation and limits on advertising.
 6. Justice: prisons on the Norwegian model, community service and fireworks.
 7. A fair state: experience next to diplomas, hearings for ministers and a free choice where the contribution for religions goes.
-8. Nature: dark skies, light pollution, energy supply, shared ownership of the grid and farming.
+8. Nature: dark skies, light pollution, energy supply, shared ownership of the grid, energy cooperatives and farming.
 9. The budget: a calculator for the yearly revenue.
 10. The steps, the political path and the answers to critics.
 11. The sources. Each number on the website has a numbered source.
