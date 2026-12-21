@@ -220,3 +220,4 @@ nav b{letter-spacing:.12em}
 @media(max-width:1440px) and (min-width:701px){nav .wrap a{font-size:13.5px}nav .wrap{gap:6px 9px}}
 .pc.food{grid-column:1/-1;border-left:4px solid #7bbf6a}
 .foodq{font-style:italic;font-size:18px;margin:4px 0 12px;color:light-dark(#2d5a22,#a9dc9c)}
+.pc.edu{grid-column:1/-1;border-left:4px solid #f2c14e}
