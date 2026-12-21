@@ -254,3 +254,7 @@ nav .wrap{max-width:none}
 .fx{display:flex;flex-direction:column}
 .fx .fair{margin-top:auto;padding-top:22px}
 .ctl .chk{display:flex;gap:16px;align-items:flex-start}
+.fxg .wide{grid-column:1/-1}
+#state{background:light-dark(#f3ece0,#1f1b16)}
+#state .lede{margin-top:18px}
+.statetag{background:#f2c14e;color:#17181a}
