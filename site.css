@@ -202,3 +202,7 @@ nav b{letter-spacing:.12em}
 .bizg p{font-size:16px;margin:0}
 .st .bizk{color:#fff;font-weight:700;margin-top:10px}
 @media(max-width:760px){.bizg{grid-template-columns:1fr}}
+#care{background:light-dark(#f3ecf6,#1b1720)}
+.caretag{background:var(--lilac);color:inherit}
+@media(max-width:1440px){nav .wrap{gap:6px 10px}}
+#care .lede{margin-top:18px}
