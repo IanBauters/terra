@@ -225,3 +225,11 @@ nav .links.end{mask-image:none;-webkit-mask-image:none}
 nav .wrap{max-width:none}
 @media(min-width:701px){nav .links{flex-wrap:wrap;overflow:visible;mask-image:none;-webkit-mask-image:none;padding:4px 0}nav .links a{padding:6px 0}}
 .stat b{white-space:nowrap}.stat b small{font-size:.55em;font-weight:900}
+/* equal-height boxes */
+.fxg{align-items:stretch}
+@media(min-width:821px){
+.pt{row-gap:0}
+.pt>div{display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:14px}
+.pt .facts{display:contents}
+.pt .op{margin:0}
+}
