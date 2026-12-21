@@ -1,6 +1,6 @@
-# Terra
+# TERRA — A fair society on a livable planet
 
-Terra is a static website about an eco-socialist plan for Belgium. The website is available in four languages:
+TERRA is a static website about an eco-socialist plan for Belgium. The website is available in four languages:
 
 | File | Language |
 |------|----------|

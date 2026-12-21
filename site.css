@@ -193,3 +193,6 @@ nav .wrap>*{flex:none}
 .fx .fxp{margin-bottom:0}
 .pc.dark{margin-top:32px}
 .pc.dark .demands{font-size:16px}
+.hero .kicker{font-size:18px;margin:0 0 18px;letter-spacing:.02em}
+.hero .kicker b{display:inline;font-size:1em;margin:0;letter-spacing:.12em;font-weight:900}
+nav b{letter-spacing:.12em}
