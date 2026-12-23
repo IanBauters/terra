@@ -434,6 +434,7 @@
 <div class="wrap">
 <h2>Sources</h2>
 <p class="lede" style="margin-top:14px">Chaque chiffre de cette page renvoie ici. Les chiffres ont été vérifiés le 19 décembre 2026. La plupart des sources sont en anglais.</p>
+<details id="srcbox"><summary><span class="so">Afficher les 205 sources</span><span class="sc">Masquer les sources</span></summary>
 <ol>
 <li id="s1"><a href="https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation">Euronews, 12 déc. 2026</a> : le gouvernement démissionne sur 10 Md€ d’économies d’ici 2029.</li>
 <li id="s2"><a href="https://www.aljazeera.com/news/2026/11/23/anti-austerity-strike-spurs-transport-chaos-across-belgium">Al Jazeera, 23 nov. 2026</a> : 11<sup>e</sup> grève dans l’espace aérien belge en autant de mois.</li>
@@ -641,10 +642,12 @@
 <li id="s204"><a href="https://www.nbb.be/doc/dq/e/dq3/histo/neco25.pdf">Banque nationale de Belgique, comptes des administrations publiques 2025</a> : déficit de 5,2 % du PIB, surtout à cause de la baisse des recettes.</li>
 <li id="s205"><a href="https://www.economy.com/belgium/nominal-gross-domestic-product">Banque nationale via Moody’s Analytics</a> : PIB nominal d’environ 164 Md€ au premier trimestre 2026.</li>
 </ol>
+</details>
 </div>
 </section>
 
 <footer class="band" style="padding-block:28px"><div class="wrap"><span>L’écosocialisme pour la Belgique · un plaidoyer chiffré</span><span>Chiffres vérifiés le 19 décembre 2026</span></div></footer>
+<script>(()=>{const d=document.getElementById("srcbox");if(!d)return;const go=h=>{if(!/^#s\d+$/.test(h))return false;const t=document.querySelector(h);if(!t)return false;d.open=true;t.scrollIntoView({block:"center"});return true};document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#s"]');if(!a)return;const h=a.getAttribute("href");if(go(h)){e.preventDefault();history.pushState(null,"",h)}});addEventListener("hashchange",()=>go(location.hash));if(location.hash)go(location.hash)})()</script>
 
 <script type="application/json" id="i18n">{"fmt": "{n} Md€", "dec": ",", "up": "jusqu’à ", "paper": "Atteint {t} sur le papier ; épargner les entreprises actives réduit ce montant. Activez les hypothèses prudentes pour voir de combien.", "closes": "Comble le trou de {t}, avec {x} de marge pour les services.", "rows": ["Impôt sur les grandes fortunes", "Plus-values sur actions (après les 0,5 Md€ actuels)", "Régimes d’exonération à l’impôt des sociétés", "Surprofits des banques", "Remboursement du diesel professionnel"], "tgt": "objectif {t}", "cmn": "Hypothèses prudentes : impôt sur la fortune −{p} %, plus-values −20 %.", "part": "Comble environ {p} % du trou de {t}. Il reste {x} : voir les choix ci-dessous.", "hint": "Épargner les entreprises actives réduira ce montant ; activez les hypothèses prudentes pour voir de combien."}</script>
 <script src="calc.js"></script>

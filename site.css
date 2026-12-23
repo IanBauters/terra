@@ -259,3 +259,8 @@ nav .wrap{max-width:none}
 #state .lede{margin-top:18px}
 .statetag{background:#f2c14e;color:#17181a}
 .pc.work{border-left:4px solid #e2553a}
+/* sources under a disclosure triangle */
+#srcbox{margin-top:22px}
+#srcbox summary{cursor:pointer;font-weight:700;font-size:17px;padding:10px 0;list-style-position:inside}
+#srcbox summary::marker{color:var(--red,#b93e2a)}
+#srcbox[open] .so,#srcbox:not([open]) .sc{display:none}

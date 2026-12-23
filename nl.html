@@ -434,6 +434,7 @@
 <div class="wrap">
 <h2>Bronnen</h2>
 <p class="lede" style="margin-top:14px">Elk cijfer op deze pagina verwijst hierheen. De cijfers werden gecontroleerd op 19 december 2026. De meeste bronnen zijn in het Engels.</p>
+<details id="srcbox"><summary><span class="so">Toon alle 205 bronnen</span><span class="sc">Verberg de bronnen</span></summary>
 <ol>
 <li id="s1"><a href="https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation">Euronews, 12 dec 2026</a>: regering neemt ontslag over €10 mld besparingen tegen 2029.</li>
 <li id="s2"><a href="https://www.aljazeera.com/news/2026/11/23/anti-austerity-strike-spurs-transport-chaos-across-belgium">Al Jazeera, 23 nov 2026</a>: 11de staking in het Belgische luchtruim in evenveel maanden.</li>
@@ -641,10 +642,12 @@
 <li id="s204"><a href="https://www.nbb.be/doc/dq/e/dq3/histo/neco25.pdf">Nationale Bank van België, overheidsrekeningen 2025</a>: tekort 5,2% van het bbp, vooral door dalende inkomsten.</li>
 <li id="s205"><a href="https://www.economy.com/belgium/nominal-gross-domestic-product">Nationale Bank via Moody’s Analytics</a>: nominaal bbp zowat €164 mld in het eerste kwartaal van 2026.</li>
 </ol>
+</details>
 </div>
 </section>
 
 <footer class="band" style="padding-block:28px"><div class="wrap"><span>Ecosocialisme voor België · een pleidooi met cijfers</span><span>Cijfers gecontroleerd op 19 december 2026</span></div></footer>
+<script>(()=>{const d=document.getElementById("srcbox");if(!d)return;const go=h=>{if(!/^#s\d+$/.test(h))return false;const t=document.querySelector(h);if(!t)return false;d.open=true;t.scrollIntoView({block:"center"});return true};document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#s"]');if(!a)return;const h=a.getAttribute("href");if(go(h)){e.preventDefault();history.pushState(null,"",h)}});addEventListener("hashchange",()=>go(location.hash));if(location.hash)go(location.hash)})()</script>
 
 <script type="application/json" id="i18n">{"fmt": "€{n} mld", "dec": ",", "up": "tot ", "paper": "Haalt {t} op papier; werkende bedrijven sparen verlaagt dat. Zet de voorzichtige aannames aan om te zien hoeveel.", "closes": "Dicht het gat van {t}, met {x} over voor diensten.", "rows": ["Belasting op grote vermogens", "Meerwaarden op aandelen (na de huidige €0,5 mld)", "Vrijstellingen vennootschapsbelasting", "Overwinsten van banken", "Dieselterugbetaling transport"], "tgt": "doel {t}", "cmn": "Voorzichtige aannames: vermogensbelasting −{p}%, meerwaardebelasting −20%.", "part": "Dicht zowat {p}% van het gat van {t}. Er blijft {x} over: zie de keuzes hieronder.", "hint": "Werkende bedrijven sparen verlaagt dat; zet de voorzichtige aannames aan om te zien hoeveel."}</script>
 <script src="calc.js"></script>
