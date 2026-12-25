@@ -264,3 +264,5 @@ nav .wrap{max-width:none}
 #srcbox summary{cursor:pointer;font-weight:700;font-size:17px;padding:10px 0;list-style-position:inside}
 #srcbox summary::marker{color:var(--red,#b93e2a)}
 #srcbox[open] .so,#srcbox:not([open]) .sc{display:none}
+
+#fixes .fxg{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
