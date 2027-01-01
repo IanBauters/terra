@@ -266,3 +266,22 @@ nav .wrap{max-width:none}
 #srcbox[open] .so,#srcbox:not([open]) .sc{display:none}
 
 #fixes .fxg{grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+
+/* icons and breathing room */
+body{line-height:1.6}
+.ic{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;margin-bottom:16px;color:var(--green);background:color-mix(in srgb,var(--green) 13%,transparent)}
+.ic svg{width:24px;height:24px}
+#state .ic,#justice .ic{color:var(--deep);background:color-mix(in srgb,var(--deep) 12%,transparent)}
+#transport .ic,#care .ic{color:var(--blue);background:color-mix(in srgb,var(--blue) 13%,transparent)}
+.pc.work .ic{color:var(--red);background:color-mix(in srgb,var(--red) 12%,transparent)}
+#path .ic,#critics .ic{color:var(--ink);background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.pc.dark .ic{color:var(--deep);background:color-mix(in srgb,var(--deep) 12%,transparent)}
+.pc{padding:32px}
+.pc h3{margin-bottom:14px;line-height:1.25}
+.pc p{margin-top:14px;line-height:1.65}
+.demands{gap:12px}
+.demands li{line-height:1.6}
+.fxg{gap:32px;margin-top:40px}
+.fx .fair{padding-top:28px}
+.band h2{margin-bottom:.35em}
+@media(max-width:600px){.pc{padding:24px}.fxg{gap:20px;margin-top:28px}.ic{width:40px;height:40px;margin-bottom:12px}.ic svg{width:22px;height:22px}}
